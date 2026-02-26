@@ -1,0 +1,35 @@
+# Python/Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Environments
+.venv/
+venv/
+env/
+.env
+
+# Data (do not upload datasets)
+*.csv
+data/
+datasets/
+train/
+train_cleaned/
+test/
+
+# Model weights/checkpoints
+*.pth
+*.pt
+*.ckpt
+checkpoints/
+models/
+weights/
+
+# Docs (optional: keep if you want)
+# *.docx
+
+# OS
+.DS_Store
+Thumbs.db
+
+sampleSubmission.csv
